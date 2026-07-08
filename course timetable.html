@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>child selector</title>
+    <style>
+        body{
+            background-color: grey;
+        }
+    </style>
+    <style>
+        h1{
+            background-color: yellow;
+            color: red;
+        }
+    </style>
+    <style>
+        body{
+            background-color: powderblue;
+            color: black;
+        }
+    </style>
+    <style>
+        div p{
+            background-color: orange;
+            color: blue;
+        }
+    </style>
+    <style>
+        div>p{
+            background-color: cyan;
+            color: brown;
+        }
+    </style>
+    <style>
+        .nested div p{
+            background-color: navy;
+            color: pink;
+        }
+    </style>
+    <style>
+        div>p:first-of-type{
+            background-color:tomato;
+        }
+    </style>
+    <style>
+        span p{
+            background-color: pink;
+            color: darkblue;
+        }
+    </style>
+    <style>
+        .nested div p{
+            background-color: lightgreen;
+            color: maroon;
+        }
+    </style>
+    <style>
+        div>p{
+            background-color:lightyellow ;
+            color: purple;
+        }
+    </style>
+    <style>
+        span{
+            background-color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>h1 HEADER</h1>
+
+    <p id="firstp">p outside div</p>
+
+    <div>
+
+        <p>p directly inside div</p>
+
+        <span>
+            <p>p inside span inside div</p>
+        </span>
+
+        <span>
+            <p>p inside span inside div</p>
+        </span>
+
+        <p>p directly inside div</p>
+
+        <div class="nesteddiv">
+
+            <p>p inside nested div</p>
+
+            <span>
+                <p>p inside span inside nested div</p>
+            </span>
+
+            <span>
+                <p>p inside span inside nested div</p>
+            </span>
+
+            <p>p inside nested div</p>
+
+        </div>
+
+        <p>p directly inside div</p>
+
+    </div>
+
+    <p>p outside div</p>
+
+</body>
+</html>
